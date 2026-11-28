@@ -4,43 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>스타벅스 안산한양대점 - 한양대 맛집</title>
+  <link rel="stylesheet" href="style.css">
   
-  <!-- CSS 디자인 코드를 HTML 안에 직접 삽입 -->
+  <!-- style.css 컬러 테마 변수 적용 -->
   <style>
+    :root {
+      --main: #E8590C;
+      --point: #5C3D2E;
+      --bg: #FFF8F0;
+      --text: #333;
+    }
+
     /* 전체 기본 설정 */
-    body { font-family: 'Malgun Gothic', sans-serif; margin: 0; padding: 0; color: #333; }
-    a { text-decoration: none; color: #333; }
+    body { font-family: 'Malgun Gothic', sans-serif; margin: 0; padding: 0; background-color: var(--bg); color: var(--text); }
+    a { text-decoration: none; color: var(--text); }
     
     /* 상단 헤더 & 메뉴바 */
-    .site-header { display: flex; justify-content: space-between; align-items: center; padding: 15px 40px; border-bottom: 1px solid #ddd; }
-    .logo { font-size: 24px; font-weight: bold; }
-    .menu a { margin-left: 20px; font-size: 16px; }
-    .menu a:hover { color: #888; }
+    .site-header { display: flex; justify-content: space-between; align-items: center; padding: 15px 40px; background-color: #fff; border-bottom: 2px solid var(--main); }
+    .logo { font-size: 24px; font-weight: bold; color: var(--main); }
+    .menu a { margin-left: 20px; font-size: 16px; color: var(--point); font-weight: 600; }
+    .menu a:hover { color: var(--main); }
     
     /* 메인 컨텐츠 영역 */
     .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
     
     /* 가게 이름 */
-    .store-name { text-align: center; margin-bottom: 40px; font-size: 32px; }
+    .store-name { text-align: center; margin-bottom: 40px; font-size: 32px; color: var(--point); }
     
     /* 위쪽 섹션 (사진 + 정보) */
-    .store-top { display: flex; gap: 40px; margin-bottom: 50px; }
+    .store-top { display: flex; gap: 40px; margin-bottom: 50px; background-color: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 2px 10px rgba(92, 61, 46, 0.08); }
     .store-photo { width: 50%; border-radius: 10px; object-fit: cover; }
     .info { width: 50%; list-style: none; padding: 0; margin: 0; line-height: 2; font-size: 16px; }
     .info li { margin-bottom: 10px; }
+    .info strong { color: var(--point); }
     
     /* 추천 메뉴 테이블 */
     .menu-table { width: 100%; border-collapse: collapse; margin-top: 15px; text-align: center; }
-    .menu-table th, .menu-table td { border: 1px solid #ccc; padding: 10px; }
-    .menu-table th { background-color: #f9f9f9; }
+    .menu-table th, .menu-table td { border: 1px solid #e2d5c8; padding: 10px; }
+    .menu-table th { background-color: var(--point); color: #fff; }
+    .menu-table td { background-color: var(--bg); }
     
     /* 아래쪽 섹션 (대표메뉴 사진) */
     .store-bottom { display: flex; gap: 20px; }
-    .store-bottom figure { margin: 0; flex: 1; text-align: center; font-weight: bold; }
-    .store-bottom img { width: 100%; border-radius: 10px; margin-bottom: 10px; border: 1px solid #eee; }
+    .store-bottom figure { margin: 0; flex: 1; text-align: center; font-weight: bold; color: var(--point); background-color: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 2px 10px rgba(92, 61, 46, 0.08); }
+    .store-bottom img { width: 100%; border-radius: 10px; margin-bottom: 10px; border: 1px solid #e2d5c8; }
     
     /* 꼬리말 */
-    .site-footer { text-align: center; padding: 30px; margin-top: 40px; border-top: 1px solid #ddd; font-size: 14px; color: #777; line-height: 1.6; }
+    .site-footer { text-align: center; padding: 30px; margin-top: 40px; border-top: 1px solid #e2d5c8; font-size: 14px; color: var(--point); line-height: 1.6; }
   </style>
 </head>
 <body>
@@ -69,7 +79,7 @@
       <ul class="info">
         <li><strong>추천 이유:</strong> 공부, 팀프로젝트 가능</li>
         <li><strong>영업시간:</strong> 07:00 ~ 21:00</li>
-        <li><strong>위치:</strong> <a href="https://naver.me/xv3eJ4Ct" target="_blank" style="color: #0066cc; text-decoration: underline;">네이버 지도에서 보기</a></li>
+        <li><strong>위치:</strong> <a href="https://naver.me/xv3eJ4Ct" target="_blank" style="color: var(--main); text-decoration: underline; font-weight: bold;">네이버 지도에서 보기</a></li>
         <li>
           <strong>추천 메뉴</strong>
           <table class="menu-table">
