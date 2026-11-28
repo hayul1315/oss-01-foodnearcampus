@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>베이커리샵 - 한양대 맛집</title>
+  <style>
+    body { font-family: 'Malgun Gothic', sans-serif; margin: 0; padding: 0; color: #333; }
+    a { text-decoration: none; color: #333; }
+    .site-header { display: flex; justify-content: space-between; align-items: center; padding: 15px 40px; border-bottom: 1px solid #ddd; }
+    .logo { font-size: 24px; font-weight: bold; }
+    .menu a { margin-left: 20px; font-size: 16px; }
+    .menu a:hover { color: #888; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+    .store-name { text-align: center; margin-bottom: 40px; font-size: 32px; }
+    .store-top { display: flex; gap: 40px; margin-bottom: 50px; }
+    .store-photo { width: 50%; border-radius: 10px; object-fit: cover; }
+    .info { width: 50%; list-style: none; padding: 0; margin: 0; line-height: 2; font-size: 16px; }
+    .info li { margin-bottom: 10px; }
+    .menu-table { width: 100%; border-collapse: collapse; margin-top: 15px; text-align: center; }
+    .menu-table th, .menu-table td { border: 1px solid #ccc; padding: 10px; }
+    .menu-table th { background-color: #f9f9f9; }
+    .store-bottom { display: flex; gap: 20px; }
+    .store-bottom figure { margin: 0; flex: 1; text-align: center; font-weight: bold; }
+    .store-bottom img { width: 100%; border-radius: 10px; margin-bottom: 10px; border: 1px solid #eee; }
+    .site-footer { text-align: center; padding: 30px; margin-top: 40px; border-top: 1px solid #ddd; font-size: 14px; color: #777; line-height: 1.6; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">한양대 맛집</a>
+    <nav class="menu">
+      <a href="hansik.html">한식</a>
+      <a href="yangsik.html">양식</a>
+      <a href="dessert.html">디저트</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="store-name">베이커리샵</h1>
+
+    <section class="store-top">
+      <!-- 깃허브에 올라간 사진 확장자 및 스펠링(backery) 적용 -->
+      <img class="store-photo" src="backeryshop.jpg" alt="베이커리샵 매장 사진">
+
+      <ul class="info">
+        <li><strong>추천 이유:</strong> 이곳에 추천 이유를 적어주세요</li>
+        <li><strong>영업시간:</strong> 00:00 ~ 00:00</li>
+        <li><strong>위치:</strong> <a href="#" target="_blank" style="color: #0066cc; text-decoration: underline;">네이버 지도에서 보기 (링크 수정 필요)</a></li>
+        <li>
+          <strong>추천 메뉴</strong>
+          <table class="menu-table">
+            <tr>
+              <th>메뉴</th>
+              <th>가격</th>
+            </tr>
+            <tr>
+              <td>추천 메뉴 1 이름</td>
+              <td>0,000원</td>
+            </tr>
+            <tr>
+              <td>추천 메뉴 2 이름</td>
+              <td>0,000원</td>
+            </tr>
+          </table>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 하단 메뉴판 및 대표메뉴 사진 -->
+    <section class="store-bottom">
+      <figure>
+        <img src="bakeryshop-menu.jpg" alt="베이커리샵 메뉴판">
+        <figcaption>메뉴판</figcaption>
+      </figure>
+      <figure>
+        <img src="bakeryshop-best.jpg" alt="베이커리샵 대표메뉴">
+        <figcaption>대표메뉴</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>한양대 맛집 | 1조</p>
+    <p>이미지 출처: 직접 촬영 / 네이버 지도</p>
+  </footer>
+</body>
+</html>
