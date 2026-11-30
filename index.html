@@ -5,16 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>한양대 주변 맛집 | 1조</title>
     <style>
+        /* 요청하신 변수 그대로 적용 */
         :root {
-            --brand-orange: #E8590C; /* 요청하신 주황색 */
-            --hover-orange: #FC8A17; /* 마우스 올렸을 때 살짝 밝아지는 주황색 */
-            --white: #FFFFFF;
+            --main: #E8590C;
+            --point: #5C3D2E;
+            --bg: #FFF8F0;
+            --text: #333;
         }
 
         body {
             font-family: 'Pretendard', -apple-system, sans-serif;
-            /* 1. 주황색 부분을 희게: 전체 배경 흰색 */
-            background-color: var(--white); 
+            /* 주황색이었던 배경을 흰색 계열(--bg)로 변경 */
+            background-color: var(--bg); 
+            color: var(--text);
             margin: 0;
             padding: 0;
             display: flex;
@@ -23,30 +26,28 @@
             min-height: 100vh;
         }
 
-        /* --- Header (상단 메뉴판 영역) --- */
         header {
             width: 100%;
-            /* 2. 흰 부분을 주황색으로: 헤더 배경 주황색 */
-            background-color: var(--brand-orange); 
+            background-color: var(--bg);
             text-align: center;
             padding: 3rem 1rem 1rem;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            /* 헤더와 본문을 깔끔하게 나누는 포인트 테두리 */
+            border-bottom: 4px solid var(--point);
         }
 
-        /* 3. 글씨를 하얗게: 제목, 부제목, 메뉴 링크 모두 흰색 */
         header h1 {
             margin: 0;
             font-size: 2.8rem;
             font-weight: 800;
-            color: var(--white); 
+            color: var(--point);
         }
 
         header p {
             margin: 0.5rem 0 1.5rem;
-            color: var(--white);
+            color: var(--point);
             font-size: 1.2rem;
             font-weight: 600;
-            opacity: 0.9;
+            opacity: 0.8;
         }
 
         nav {
@@ -58,7 +59,7 @@
 
         nav a {
             text-decoration: none;
-            color: var(--white);
+            color: var(--point);
             font-weight: 700;
             font-size: 1.1rem;
             padding: 0.5rem 1rem;
@@ -67,11 +68,10 @@
         }
 
         nav a:hover {
-            background-color: var(--white);
-            color: var(--brand-orange); /* 마우스 올리면 글씨가 주황색으로 반전 */
+            background-color: var(--main);
+            color: #FFFFFF;
         }
 
-        /* --- Main (중앙 콘텐츠 영역) --- */
         main {
             flex: 1;
             width: 100%;
@@ -90,26 +90,26 @@
             display: block;
             text-align: center;
             padding: 2.5rem;
-            /* 2. 흰 부분을 주황색으로: 박스 배경 주황색 */
-            background-color: var(--brand-orange);
+            /* 흰색이었던 박스를 주황색(--main)으로 변경 */
+            background-color: var(--main);
+            /* 주황색 배경에 흰 글자 적용 */
+            color: #FFFFFF;
+            /* 박스 테두리는 사진처럼 갈색(--point) 유지 */
+            border: 3px solid var(--point);
             border-radius: 16px;
             text-decoration: none;
-            /* 3. 글씨를 하얗게: 박스 안 글씨 흰색 */
-            color: var(--white);
             font-size: 1.8rem;
             font-weight: 800;
             transition: all 0.2s ease;
-            border: none; 
-            box-shadow: 0 4px 12px rgba(232, 89, 12, 0.2);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
         }
 
         .box:hover {
-            background-color: var(--hover-orange);
             transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(232, 89, 12, 0.4);
+            box-shadow: 0 8px 20px rgba(232, 89, 12, 0.3);
+            opacity: 0.9;
         }
 
-        /* Thanks 버튼 영역 */
         .thanks-section {
             margin-top: 4rem;
             text-align: center;
@@ -118,20 +118,20 @@
         .thanks-box {
             display: inline-block;
             padding: 1.2rem 3rem;
-            background-color: var(--white);
-            color: var(--brand-orange);
+            /* 버튼도 동일하게 주황 배경 + 흰 글자로 맞춤 */
+            background-color: var(--main);
+            color: #FFFFFF;
             text-decoration: none;
             border-radius: 50px;
             font-size: 1.2rem;
             font-weight: 700;
             transition: all 0.2s ease;
-            border: 2px solid var(--brand-orange);
+            border: 2px solid var(--point);
         }
 
         .thanks-box:hover {
-            background-color: var(--brand-orange);
-            color: var(--white);
             transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(232, 89, 12, 0.3);
         }
     </style>
 </head>
@@ -150,14 +150,13 @@
 
     <main>
         <div class="grid-boxes">
-            <!-- 캡처해주신 텍스트와 똑같이 맞췄습니다 -->
             <a href="korean.html" class="box">Korean 한식</a>
             <a href="western.html" class="box">Western 양식</a>
             <a href="dessert.html" class="box">Dessert 디저트</a>
         </div>
 
         <div class="thanks-section">
-            <a href="thanks.html" class="thanks-box">감사 인사 & 출처</a>
+            <a href="thanks.html" class="thanks-box">🙏 Thanks</a>
         </div>
     </main>
 
