@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>한양대 맛집 - 1조</title>
+    <title>한양대 맛집 - 메인 메뉴</title>
     <style>
         :root {
-            --main: #E8590C;
+            --main: #FC8A17;
             --point: #5C3D2E;
             --bg: #FFF8F0;
             --text: #333;
@@ -18,82 +18,113 @@
             color: var(--text);
             margin: 0;
             padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* 화면 전체 높이 사용 */
         }
         
-        header {
+        /* 1. 상단 메뉴판 */
+        header.top-menu {
             background-color: #ffffff;
-            padding: 4rem 1rem 3rem;
+            padding: 2rem 1rem;
             text-align: center;
-            border-bottom: 4px solid var(--main);
+            border-bottom: 5px solid var(--main);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
         }
         
-        h1 {
+        header.top-menu h1 {
             margin: 0;
-            font-size: 3rem;
+            font-size: 2.5rem;
             font-weight: 800;
             color: var(--point);
         }
         
-        p.subtitle {
-            color: var(--text);
-            opacity: 0.7;
-            margin-top: 0.8rem;
-            font-size: 1.1rem;
-        }
-        
+        /* 중앙 콘텐츠 영역 */
         .container {
-            max-width: 600px;
+            flex: 1;
+            max-width: 500px;
             margin: 3rem auto;
-            padding: 0 1rem;
+            padding: 0 1.5rem;
+            width: 100%;
+            box-sizing: border-box;
         }
         
-        /* 기존 가게 목록 스타일을 카테고리 목록으로 그대로 사용 */
-        .category-list {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-        
-        .category-list li {
-            margin-bottom: 1rem;
-        }
-        
-        .category-list a {
+        /* 2. 아래 3개의 칸 (한식, 양식, 디저트) */
+        .grid-boxes {
             display: flex;
-            align-items: center;
-            padding: 1.5rem;
+            flex-direction: column;
+            gap: 1.5rem; /* 칸과 칸 사이 간격 */
+        }
+        
+        .box {
+            display: block;
+            text-align: center;
+            padding: 2.5rem;
             background-color: #ffffff;
-            border-radius: 12px;
+            border: 3px solid var(--point); /* 확실한 칸 모양을 위한 테두리 */
+            border-radius: 16px;
             text-decoration: none;
             color: var(--point);
-            font-weight: 600;
-            font-size: 1.2rem;
-            border: 2px solid transparent;
-            box-shadow: 0 2px 8px rgba(92, 61, 46, 0.08);
+            font-size: 1.8rem;
+            font-weight: 800;
             transition: all 0.2s ease;
         }
         
-        .category-list a:hover {
-            transform: translateY(-3px);
+        /* 칸에 마우스를 올렸을 때 효과 */
+        .box:hover {
+            background-color: var(--main);
+            color: #ffffff;
             border-color: var(--main);
-            color: var(--main);
-            box-shadow: 0 6px 16px rgba(232, 89, 12, 0.15);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(252, 138, 23, 0.3);
+        }
+        
+        /* 3. 밑엔 thanks.html 이동 버튼 */
+        .thanks-section {
+            margin-top: 4rem;
+            padding-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .thanks-box {
+            display: inline-block;
+            padding: 1.2rem 3rem;
+            background-color: var(--point);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            transition: all 0.2s ease;
+        }
+        
+        .thanks-box:hover {
+            background-color: var(--main);
+            transform: scale(1.05); /* 살짝 커지는 효과 */
+            box-shadow: 0 5px 15px rgba(252, 138, 23, 0.4);
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>한양대 맛집</h1>
-        <p class="subtitle">1조 프로젝트 (oss-01-foodnearcampus)</p>
+    
+    <!-- 상단 메뉴판 -->
+    <header class="top-menu">
+        <h1>메뉴판</h1>
     </header>
 
     <div class="container">
-        <!-- 개별 매장(미올로 등)을 모두 지우고 3개 카테고리만 남김 -->
-        <ul class="category-list">
-            <li><a href="western.html">🍝 양식</a></li>
-            <li><a href="korean.html">🍚 한식</a></li>
-            <li><a href="dessert.html">🍰 디저트</a></li>
-        </ul>
+        <!-- 3개의 칸 (각각의 리스트 페이지로 이동) -->
+        <div class="grid-boxes">
+            <a href="korean.html" class="box">🍚 한식</a>
+            <a href="western.html" class="box">🍝 양식</a>
+            <a href="dessert.html" class="box">🍰 디저트</a>
+        </div>
+        
+        <!-- 밑에 thanks.html 로 이동 -->
+        <div class="thanks-section">
+            <a href="thanks.html" class="thanks-box">🙏 Thanks</a>
+        </div>
     </div>
+
 </body>
 </html>
