@@ -18,23 +18,18 @@
             color: var(--text);
             margin: 0;
             padding: 0;
-            scroll-behavior: smooth;
         }
         
         header {
             background-color: #ffffff;
-            padding: 3rem 1rem 0;
+            padding: 4rem 1rem 2rem;
             text-align: center;
             border-bottom: 4px solid var(--main);
-            position: sticky;
-            top: 0;
-            z-index: 100;
         }
         
-        /* h1 제목을 가장 크게 수정 */
         h1 {
             margin: 0;
-            font-size: 3rem; 
+            font-size: 3rem;
             font-weight: 800;
             color: var(--point);
         }
@@ -43,120 +38,26 @@
             color: var(--text);
             opacity: 0.7;
             margin-top: 0.8rem;
-            margin-bottom: 2rem;
             font-size: 1.1rem;
-        }
-        
-        nav {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            padding-bottom: 1rem;
-        }
-        
-        nav a {
-            text-decoration: none;
-            color: var(--point);
-            font-weight: 700;
-            font-size: 1.1rem;
-            padding: 0.5rem 1rem;
-            border-radius: 8px;
-            transition: all 0.2s ease;
-        }
-        
-        nav a:hover {
-            background-color: var(--main);
-            color: #ffffff;
         }
         
         .container {
-            max-width: 600px;
-            margin: 2rem auto;
-            padding: 0 1rem 2rem;
+            max-width: 500px;
+            margin: 4rem auto;
+            padding: 0 1rem;
         }
         
-        section {
-            margin-bottom: 3rem;
-            scroll-margin-top: 160px; /* 제목이 커진 만큼 스크롤 여백 증가 */
-        }
-        
-        h2 {
-            color: var(--main);
-            font-size: 1.5rem;
-            border-bottom: 2px dashed rgba(92, 61, 46, 0.2);
-            padding-bottom: 0.5rem;
-            margin-bottom: 1.2rem;
-        }
-        
-        .store-list {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-        
-        .store-list li {
-            margin-bottom: 1rem;
-        }
-        
-        .store-list a {
+        .category-menu {
             display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .category-menu a {
+            display: flex;
+            justify-content: center;
             align-items: center;
-            padding: 1.5rem;
+            padding: 2.5rem;
             background-color: #ffffff;
-            border-radius: 12px;
-            text-decoration: none;
-            color: var(--point);
-            font-weight: 600;
-            border: 2px solid transparent;
-            box-shadow: 0 2px 8px rgba(92, 61, 46, 0.08);
-            transition: all 0.2s ease;
-        }
-        
-        .store-list a:hover {
-            transform: translateY(-3px);
-            border-color: var(--main);
-            color: var(--main);
-            box-shadow: 0 6px 16px rgba(232, 89, 12, 0.15);
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <!-- 가장 큰 제목으로 변경 -->
-        <h1>한양대 맛집</h1>
-        <p class="subtitle">1조 프로젝트 (oss-01-foodnearcampus)</p>
-        
-        <nav>
-            <a href="#western">양식</a>
-            <a href="#korean">한식</a>
-            <a href="#dessert">디저트</a>
-        </nav>
-    </header>
-
-    <div class="container">
-        <section id="western">
-            <h2>🍝 양식</h2>
-            <ul class="store-list">
-                <li><a href="miolo.html">미올로 (miolo)</a></li>
-                <li><a href="oozy.html">우지 (oozy)</a></li>
-            </ul>
-        </section>
-
-        <section id="korean">
-            <h2>🍚 한식</h2>
-            <ul class="store-list">
-                <li><a href="#">(추가 예정) 한식당</a></li>
-            </ul>
-        </section>
-
-        <section id="dessert">
-            <h2>🍰 디저트</h2>
-            <ul class="store-list">
-                <li><a href="twosome.html">투썸플레이스 안산꿈의교회점</a></li>
-                <li><a href="starbucks.html">스타벅스 안산한양대점</a></li>
-                <li><a href="bakeryshop.html">베이커리샵 (bakeryshop)</a></li>
-            </ul>
-        </section>
-    </div>
-</body>
-</html>
+            border-radius: 16px;
+            text-
