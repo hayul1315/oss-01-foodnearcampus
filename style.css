@@ -111,6 +111,7 @@ main section {
 /* 링크 */
 a {
     color: #E8590C;
+    overflow-wrap: break-word;
 }
 
 .back-button {
@@ -168,11 +169,12 @@ footer {
         width: 100%;
     }
 
-   restaurant-image {
-    width: 100%;
-    min-height: 200px;
-    height: 200px;
-}
+    .restaurant-image {
+        flex: none;
+        width: 100%;
+        min-height: 200px;
+        height: 200px;
+    }
 
     .menu-item {
         font-size: 14px;
