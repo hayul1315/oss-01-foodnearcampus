@@ -11,7 +11,7 @@
 
 -dessert: 유보라
 
-## main에다가 절대로 commit하지 않음!!
+## 📌 main에다가 절대로 commit하지 않음!!
 
 
 ## 페이지 구성
