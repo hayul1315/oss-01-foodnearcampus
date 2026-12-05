@@ -2,7 +2,7 @@
 
 ## 웹사이트 바로 가기
 
-[]
+[https://hayul1315.github.io/oss-01-foodnearcampus/]
 
 ## 각자 맡은 역할
 -korean: 김민서
