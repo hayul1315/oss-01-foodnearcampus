@@ -2,7 +2,7 @@
 
 ## 웹사이트 바로 가기
 
-[https://hayul1315.github.io/oss-01-foodnearcampus/]
+[대학교 근처 맛집 웸사이트 바로 가기]  ->  https://hayul1315.github.io/oss-01-foodnearcampus/
 
 ## 각자 맡은 역할
 -korean: 김민서
@@ -11,7 +11,7 @@
 
 -dessert: 유보라
 
--main에다가 절대로 commit하지 않음!!
+## main에다가 절대로 commit하지 않음!!
 
 
 ## 페이지 구성
